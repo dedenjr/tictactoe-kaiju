@@ -1,0 +1,38 @@
+{
+  "name": "kaiju-crisis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KAIJU CRISIS — A Retro 3D Arcade Tic-Tac-Toe Game built with Next.js, React Three Fiber, Three.js, GSAP, and Zustand",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.544.0",
+    "next": "^16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.187.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.187.0",
+    "eslint": "^9.36.0",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
